@@ -32,11 +32,11 @@ void printdone(const Im *ims, int imsCount, int type, const char *varNames, int 
     bool firstTerm = true;
     for (int i = 0; i < imsCount; i++){
         if (!ims[i].essential) continue;
+        if (!i && !type) printf("Your KMF is: ");
+        if (!i && type) printf("Your DMF is: ");
         if (!type) {
             printf("(");
         }
-        if (!i && !type) printf("Your KMF is: ");
-        if (!i && type) printf("Your DMF is: ");
         bool firstLiteral = true;
         
         bool allTwos = true;
